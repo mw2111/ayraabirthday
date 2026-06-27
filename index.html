@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Ayra Najla Qonita - Happy Birthday</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <div class="ambient-background"></div>
+    <div id="particle-container"></div>
+
+    <audio id="bg-music" loop preload="auto">
+        <source src="assets/music/love-season.mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="music-btn" class="music-controller glassmorphism hidden">
+        <span id="music-icon" class="icon">▶️</span>
+    </button>
+
+    <div id="splash-screen" class="splash-screen">
+        <div class="splash-content">
+            <h1 class="splash-title reveal-text">Happy Birthday 🤍</h1>
+            <p class="splash-subtitle reveal-text delay-1">Every memory with you is my favorite season.</p>
+            <button id="enter-btn" class="enter-btn glassmorphism reveal-text delay-2">
+                Open Book
+            </button>
+        </div>
+    </div>
+
+    <main id="main-content" class="hidden-content">
+
+        <section id="book-section" class="section-padding">
+            <div class="section-header reveal fade-up">
+                <h2>Chapter of Us</h2>
+                <p>A collection of my favorite moments</p>
+            </div>
+            
+            <div class="book-wrapper reveal zoom-in delay-1">
+                <div class="book" id="flipbook">
+                    <div class="page" id="page-0">
+                        <div class="front cover-page glassmorphism">
+                            <img src="assets/img/ayra11.jpg" alt="Cover" class="book-img">
+                            <h3>Our Story</h3>
+                            <p class="swipe-instruction">Click to open ✧</p>
+                        </div>
+                        <div class="back page-content">
+                            <p class="page-text">"Ayraa da bestt a girl on 2024 !"</p>
+                        </div>
+                    </div>
+                    
+                    <div class="page" id="page-1">
+                        <div class="front page-content">
+                            <img src="assets/img/ayra1.jpg" alt="Memory 1" class="book-img">
+                            <p class="caption">When I first saw you, I knew.</p>
+                        </div>
+                        <div class="back page-content">
+                            <img src="assets/img/ayra2.jpg" alt="Memory 2" class="book-img">
+                            <p class="caption">Every smile of yours brightens my day.</p>
+                        </div>
+                    </div>
+
+                    <div class="page" id="page-2">
+                        <div class="front page-content">
+                            <img src="assets/img/ayra9.jpg" alt="Memory 3" class="book-img">
+                            <p class="caption">Finding peace in your presence.</p>
+                        </div>
+                        <div class="back page-content">
+                            <img src="assets/img/ayra4.jpg" alt="Memory 4" class="book-img">
+                            <p class="caption">You are my safe place.</p>
+                        </div>
+                    </div>
+
+                    <div class="page" id="page-3">
+                        <div class="front page-content">
+                            <img src="assets/img/ayra5.jpg" alt="Memory 5" class="book-img">
+                            <p class="caption">Adventures are better with you.</p>
+                        </div>
+                        <div class="back page-content">
+                            <img src="assets/img/ayra6.jpg" alt="Memory 6" class="book-img">
+                            <p class="caption">Growing and learning side by side.</p>
+                        </div>
+                    </div>
+
+                    <div class="page" id="page-4">
+                        <div class="front page-content">
+                            <img src="assets/img/ayra7.jpg" alt="Memory 7" class="book-img">
+                            <p class="caption">I love every little detail about you.</p>
+                        </div>
+                        <div class="back page-content">
+                            <img src="assets/img/ayra8.jpg" alt="Memory 8" class="book-img">
+                            <p class="caption">To the moon and back.</p>
+                        </div>
+                    </div>
+
+                    <div class="page" id="page-5">
+                        <div class="front page-content">
+                            <img src="assets/img/ayra10.jpg" alt="Memory 9" class="book-img">
+                            <p class="caption">Building a beautiful future.</p>
+                        </div>
+                        <div class="back page-content">
+                            <img src="assets/img/ayra12.jpg" alt="Memory 10" class="book-img">
+                            <p class="caption">Happy Birthday, a little girl 🤍</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="book-controls reveal fade-up delay-2">
+                <button id="prev-btn" class="nav-btn glassmorphism">← Prev</button>
+                <button id="next-btn" class="nav-btn glassmorphism">Next →</button>
+            </div>
+        </section>
+
+        <section id="timeline-section" class="section-padding">
+            <div class="section-header reveal fade-up">
+                <h2>Our Journey</h2>
+                <p>Miles covered, memories made</p>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-item reveal fade-left">
+                    <div class="timeline-icon glassmorphism">✨</div>
+                    <div class="timeline-content glassmorphism">
+                        <h3>Pertama Bertemu</h3>
+                        <p>Kitaa ketemu di OSIS lho xD</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal fade-right">
+                    <div class="timeline-icon glassmorphism">💬</div>
+                    <div class="timeline-content glassmorphism">
+                        <h3>Pertama Chat</h3>
+                        <p>Awal chattan kita, perkara Rimuru yek</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal fade-left">
+                    <div class="timeline-icon glassmorphism">📸</div>
+                    <div class="timeline-content glassmorphism">
+                        <h3>Foto Pertama</h3>
+                        <p>First time mungkin keruma / pas  lengser xD</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal fade-right">
+                    <div class="timeline-icon glassmorphism">🌊</div>
+                    <div class="timeline-content glassmorphism">
+                        <h3>Jalan Bersama</h3>
+                        <p>Kita pernah lho nonton Kimetsu, Inget?</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal fade-left">
+                    <div class="timeline-icon glassmorphism">🎂</div>
+                    <div class="timeline-content glassmorphism">
+                        <h3>Birthday</h3>
+                        <p>Kue ulang tahun pertama kamu di 2025 !</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal fade-right">
+                    <div class="timeline-icon glassmorphism">❤️</div>
+                    <div class="timeline-content glassmorphism">
+                        <h3>Hari Ini</h3>
+                        <p>Dan masih banyak lagi cerita yang akan kita ukir.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+<section id="gallery-section" class="section-padding">
+    <div class="section-header reveal blur-reveal">
+        <h2>Captured Light</h2>
+        <p>Pieces of our time</p>
+    </div>
+    
+<div class="masonry-grid" id="masonry-gallery">
+    <div class="masonry-item reveal fade-up">
+        <img src="assets/img/gi1.jpg" alt="Memory 1" class="gallery-img" loading="lazy">
+    </div>
+    <div class="masonry-item reveal fade-up">
+        <img src="assets/img/us1.jpg" alt="Memory 2" class="gallery-img" loading="lazy">
+    </div>
+    <div class="masonry-item reveal fade-up">
+        <img src="assets/img/kue1.jpg" alt="Memory 3" class="gallery-img" loading="lazy">
+    </div>
+    <div class="masonry-item reveal fade-up">
+        <img src="assets/img/us3.jpg" alt="Memory 4" class="gallery-img" loading="lazy">
+    </div>
+    <div class="masonry-item reveal fade-up">
+        <img src="assets/img/us2.jpg" alt="Memory 5" class="gallery-img" loading="lazy">
+    </div>
+</div>
+
+        <section id="letter-section" class="section-padding">
+            <div class="letter-wrapper glassmorphism reveal zoom-in">
+                <div class="letter-header">
+                    <span class="sparkle">✧</span>
+                    <h2>A Letter For You</h2>
+                    <span class="sparkle">✧</span>
+                </div>
+                <div class="letter-body">
+                    <p id="typewriter-text"></p>
+                    <span id="typewriter-cursor">|</span>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer glassmorphism">
+            <p>Made by Ias</p>
+        </footer>
+
+    </main>
+
+    <div id="lightbox" class="lightbox">
+        <button id="close-lightbox" class="close-btn glassmorphism">✕</button>
+        <img id="lightbox-img" src="" alt="Zoomed Memory">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
